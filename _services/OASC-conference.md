@@ -1,5 +1,5 @@
 ---
-title: "OASC Annual Conference 2027"
+title: "OASC Conference 2027"
 date: 2026-12-01
 event_date: 2027-01-26
 event_date_end: 2027-01-27
@@ -47,8 +47,9 @@ article > h1:first-of-type {
 /* HERO IMAGE */
 .ev .ev-hero-img {
   width: 100%;
-  max-height: 340px;
-  object-fit: cover;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
   border-radius: 14px;
   margin-bottom: 32px;
   display: block;
@@ -207,13 +208,13 @@ article > h1:first-of-type {
 <div class="ev">
 
   <!-- HERO IMAGE -->
-  <img class="ev-hero-img" src="/images/Banner-newsletter.png" alt="OASC Annual Conference 2027 in Aarhus" />
+  <img class="ev-hero-img" src="/images/Banner-newsletter.png" alt="OASC Conference 2027 in Aarhus" />
 
   <!-- LABEL -->
   <div class="ev-label">Upcoming Event</div>
 
   <!-- TITLE -->
-  <h1 class="ev-title">OASC Annual Conference 2027: Open &amp; Agile Digital Transformation in Practice</h1>
+  <h1 class="ev-title">OASC Conference 2027: Open &amp; Agile Digital Transformation in Practice</h1>
 
   <!-- META PILLS -->
   <div class="ev-meta">
@@ -248,7 +249,7 @@ article > h1:first-of-type {
 
   <!-- BODY -->
   <div class="ev-body">
-    <p>The OASC Annual Conference is the flagship event of the Open &amp; Agile Smart Cities &amp; Communities (OASC) network, a global network of more than 195 cities and regions in over 40 countries. It is where the community comes together to discuss how today's digital transformation challenges can be addressed by returning to OASC's core values of openness and agility, with a focus on developing interoperable solutions.</p>
+    <p>The OASC Annual Conference is the flagship event of the Open &amp; Agile Smart Cities &amp; Communities (OASC) network, a global network of more than 200 cities and regions in over 40 countries. It is where the community comes together to discuss how today's digital transformation challenges can be addressed by returning to OASC's core values of openness and agility, with a focus on developing interoperable solutions.</p>
     <p>Under the theme "Open &amp; Agile Digital Transformation in Practice", the 2027 edition builds on earlier discussions of interoperability and Minimal Interoperability Mechanisms (MIMs) and turns to current issues such as AI, data sovereignty and the impact of funding. The conference brings together public administrators, policymakers, technologists, researchers and innovators, as well as cities, communities and other smart city stakeholders.</p>
     <p>Over two days in Aarhus, participants can:</p>
     <ul>
