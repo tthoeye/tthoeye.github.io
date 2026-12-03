@@ -2,7 +2,6 @@
 title: "LDT4SSC Info Session – Open Call 4"
 date: 2026-12-03
 event_date: 2026-12-09
-event_date_end: 2026-12-09
 event_location: "Online"
 type: "event"
 ---
