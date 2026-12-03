@@ -395,6 +395,9 @@ banner: /images/banner-call-one.jpg
       <div class="hero-badge"><span class="dot"></span> Open Call 4 · Status: Open</div>
       <h1>Interconnect the <span class="accent">European</span> Digital Twin Network</h1>
       <p class="hero-sub">The LDT4SSC project, funded by the Digital Europe Programme, invites cities and organisations to apply for its fourth round of open calls — supporting pilots that demonstrate how existing Local Digital Twins can interconnect at European scale.</p>
+      <div class="hero-btns">
+        <a href="https://ldt4ssc.eu/services/info-session-4/" class="btn btn-blue">Join the info session · 9 December 2026, 12:00–13:00 CET →</a>
+      </div>
       <div class="hero-stats">
         <div class="stat"><div class="stat-val">€1M</div><div class="stat-lbl">Max / Consortium</div></div>
         <div class="stat"><div class="stat-val">50%</div><div class="stat-lbl">Co-funding</div></div>
