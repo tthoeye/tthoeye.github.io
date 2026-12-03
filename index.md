@@ -99,6 +99,9 @@ banner: /images/generalbanner.jpg
   max-width: 680px;
   margin: 0 auto 36px;
 }
+.oc2 .info-pill { display: inline-flex; align-items: center; gap: 10px; background: #fff; border: 1.5px solid var(--blue); color: var(--blue) !important; font-size: 13.5px; font-weight: 700; padding: 8px 8px 8px 16px; border-radius: 100px; margin: 0 auto 32px; transition: background 0.15s, transform 0.15s; }
+.oc2 .info-pill:hover { background: var(--blue-pale); transform: translateY(-1px); }
+.oc2 .info-pill .ip-cta { background: var(--blue); color: #fff; padding: 5px 12px; border-radius: 100px; font-size: 12.5px; }
 .oc2 .hero-btns { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; margin-bottom: 44px; }
 .oc2 .hero-stats { display: grid; grid-template-columns: repeat(4,1fr); border: 1.5px solid var(--blue-pale); border-radius: 10px; overflow: hidden; background: #fff; max-width: 780px; margin: 0 auto; }
 .oc2 .stat { padding: 18px 20px; border-right: 1.5px solid var(--blue-pale); }
@@ -173,6 +176,7 @@ banner: /images/generalbanner.jpg
     <div class="sec-label">EU-Funded Project</div>
     <h1>Local Digital Twins for <span class="accent">Smart and Sustainable</span> Communities</h1>
     <p class="hero-sub">LDT4SSC supports cities, regions and public authorities across Europe in developing, connecting and advancing Local Digital Twins — enabling AI-supported decision making for a greener, more inclusive future.</p>
+    <a href="https://ldt4ssc.eu/services/info-session-4/" class="info-pill">Open Call 4 info session · 9 December 2026, 12:00–13:00 CET <span class="ip-cta">Register →</span></a>
     <div class="hero-stats">
       <div class="stat"><div class="stat-val">€17M</div><div class="stat-lbl">Total Funding</div></div>
       <div class="stat"><div class="stat-val">4</div><div class="stat-lbl">Open Calls</div></div>
@@ -252,7 +256,6 @@ banner: /images/generalbanner.jpg
       <div>
         <div class="call-meta" style="margin-bottom: 16px;">
           <span>Status: <strong>Closed</strong></span>
-          <span>Deadline: <strong>13 July 2026</strong></span>
         </div>
         <a href="/call-three/" class="btn btn-outline" style="font-size:13px; padding: 9px 16px;">View Call 3</a>
       </div>
