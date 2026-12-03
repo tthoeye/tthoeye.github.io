@@ -176,7 +176,7 @@ banner: /images/generalbanner.jpg
     <div class="sec-label">EU-Funded Project</div>
     <h1>Local Digital Twins for <span class="accent">Smart and Sustainable</span> Communities</h1>
     <p class="hero-sub">LDT4SSC supports cities, regions and public authorities across Europe in developing, connecting and advancing Local Digital Twins — enabling AI-supported decision making for a greener, more inclusive future.</p>
-    <a href="https://ldt4ssc.eu/services/info-session-4/" class="info-pill">Open Call 4 info session · 9 December 2026, 12:00–13:00 CET <span class="ip-cta">Register →</span></a>
+    <a href="https://ldt4ssc.eu/services/info-session-4/" class="info-pill">Open Call 4 Info Session · 9 December 2026, 12:00–13:00 CET <span class="ip-cta">Register →</span></a>
     <div class="hero-stats">
       <div class="stat"><div class="stat-val">€17M</div><div class="stat-lbl">Total Funding</div></div>
       <div class="stat"><div class="stat-val">4</div><div class="stat-lbl">Open Calls</div></div>
