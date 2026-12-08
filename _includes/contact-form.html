@@ -5,14 +5,14 @@
   </div>
   <form
     class="contact-form"
-    action="https://formsubmit.co/info@ldt4ssc.eu"
+    action="https://api.web3forms.com/submit"
     method="POST"
   >
-    <input type="hidden" name="_subject" value="New message from the LDT4SSC FAQ page">
-    <input type="hidden" name="_next" value="https://ldt4ssc.eu/contact-success/">
-    <input type="hidden" name="_captcha" value="false">
-    <input type="hidden" name="_template" value="table">
-    <input type="text" name="_honey" class="contact-form__honeypot" tabindex="-1" autocomplete="off">
+    <!-- Web3Forms access key for info@ldt4ssc.eu (safe to publish: it can only send to that inbox) -->
+    <input type="hidden" name="access_key" value="d46d0f0a-5490-44db-b592-166d30630e42">
+    <input type="hidden" name="from_name" value="LDT4SSC FAQ page">
+    <input type="hidden" name="redirect" value="https://ldt4ssc.eu/contact-success/">
+    <input type="checkbox" name="botcheck" class="contact-form__honeypot" tabindex="-1" autocomplete="off">
     <div class="contact-form__grid">
       <div class="contact-form__field">
         <label for="contact-name">Name</label>
@@ -37,7 +37,7 @@
     </div>
     <div class="contact-form__actions">
       <button type="submit" class="button contact-form__submit">Submit request</button>
-      <p class="contact-form__note">Submitting this form uses FormSubmit to deliver your message to our team.</p>
+      <p class="contact-form__note">Submitting this form uses Web3Forms to deliver your message to our team. If the form does not work, please email us at <a href="mailto:info@ldt4ssc.eu">info@ldt4ssc.eu</a>.</p>
     </div>
   </form>
 </section>
