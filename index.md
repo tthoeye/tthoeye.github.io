@@ -99,9 +99,6 @@ banner: /images/generalbanner.jpg
   max-width: 680px;
   margin: 0 auto 36px;
 }
-.oc2 .info-pill { display: inline-flex; align-items: center; gap: 10px; background: #fff; border: 1.5px solid var(--blue); color: var(--blue) !important; font-size: 13.5px; font-weight: 700; padding: 8px 8px 8px 16px; border-radius: 100px; margin: 0 auto 32px; transition: background 0.15s, transform 0.15s; }
-.oc2 .info-pill:hover { background: var(--blue-pale); transform: translateY(-1px); }
-.oc2 .info-pill .ip-cta { background: var(--blue); color: #fff; padding: 5px 12px; border-radius: 100px; font-size: 12.5px; }
 .oc2 .hero-btns { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; margin-bottom: 44px; }
 .oc2 .hero-stats { display: grid; grid-template-columns: repeat(4,1fr); border: 1.5px solid var(--blue-pale); border-radius: 10px; overflow: hidden; background: #fff; max-width: 780px; margin: 0 auto; }
 .oc2 .stat { padding: 18px 20px; border-right: 1.5px solid var(--blue-pale); }
@@ -150,8 +147,22 @@ banner: /images/generalbanner.jpg
 .oc2 .call-meta { display: flex; flex-direction: column; gap: 5px; font-size: 12px; color: var(--grey-mid); }
 .oc2 .call-meta strong { color: var(--ink); }
 
-/* CTA row */
-.oc2 .cta-row { display: flex; gap: 14px; flex-wrap: wrap; justify-content: center; margin-bottom: 8px; }
+/* Get involved */
+.oc2 .gi-title { font-size: clamp(22px, 2.8vw, 32px); font-weight: 700; color: var(--ink); line-height: 1.15; margin-bottom: 10px; }
+.oc2 .gi-sub { font-size: 16px; color: var(--grey-mid); max-width: 600px; margin: 0 auto 32px; line-height: 1.7; }
+.oc2 .gi-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; text-align: left; margin-bottom: 8px; }
+.oc2 .gi-card { border-radius: 14px; padding: 36px 34px; display: flex; flex-direction: column; gap: 14px; transition: box-shadow 0.2s, transform 0.2s; }
+.oc2 .gi-card:hover { transform: translateY(-3px); }
+.oc2 .gi-yellow { background: var(--yellow-tint); border: 1.5px solid var(--yellow-pale); border-top: 5px solid var(--yellow); }
+.oc2 .gi-yellow:hover { box-shadow: 0 8px 24px rgba(245,180,0,0.18); }
+.oc2 .gi-green  { background: var(--green-tint);  border: 1.5px solid var(--green-pale);  border-top: 5px solid var(--green); }
+.oc2 .gi-green:hover  { box-shadow: 0 8px 24px rgba(41,163,41,0.15); }
+.oc2 .gi-tag { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+.oc2 .gi-yellow .gi-tag { color: #9a7300; }
+.oc2 .gi-green  .gi-tag { color: var(--green); }
+.oc2 .gi-card h3 { font-size: 21px !important; font-weight: 700; color: var(--ink) !important; line-height: 1.25; margin: 0 !important; }
+.oc2 .gi-card p { font-size: 14.5px; color: var(--grey); line-height: 1.7; flex: 1; }
+.oc2 .gi-card .btn { align-self: flex-start; font-size: 14.5px; padding: 13px 24px; }
 
 /* Hide intro image */
 .intro img { display: none !important; }
@@ -164,6 +175,8 @@ banner: /images/generalbanner.jpg
   .oc2 .hero { padding: 32px 24px; }
   .oc2 .goals-grid  { grid-template-columns: 1fr; }
   .oc2 .calls-strip { grid-template-columns: 1fr; }
+  .oc2 .gi-grid { grid-template-columns: 1fr; }
+  .oc2 .gi-card { padding: 26px 22px; }
   .oc2 .hero-stats  { grid-template-columns: repeat(2,1fr); }
   .oc2 .hero-stats .stat:nth-child(2) { border-right: none; }
 }
@@ -176,7 +189,6 @@ banner: /images/generalbanner.jpg
     <div class="sec-label">EU-Funded Project</div>
     <h1>Local Digital Twins for <span class="accent">Smart and Sustainable</span> Communities</h1>
     <p class="hero-sub">LDT4SSC supports cities, regions and public authorities across Europe in developing, connecting and advancing Local Digital Twins — enabling AI-supported decision making for a greener, more inclusive future.</p>
-    <a href="https://ldt4ssc.eu/services/info-session-4/" class="info-pill">Open Call 4 Info Session · 9 December 2026, 12:00–13:00 CET <span class="ip-cta">Register →</span></a>
     <div class="hero-stats">
       <div class="stat"><div class="stat-val">€17M</div><div class="stat-lbl">Total Funding</div></div>
       <div class="stat"><div class="stat-val">4</div><div class="stat-lbl">Open Calls</div></div>
@@ -280,12 +292,23 @@ banner: /images/generalbanner.jpg
 
   <div class="sec-divider"></div>
 
-  <!-- CTA -->
-  <div class="sec-label" style="margin-bottom: 16px;">Get Involved</div>
-  <p style="font-size: 15px; color: var(--grey-mid); max-width: 560px; margin: 0 auto 28px; line-height: 1.7;">Subscribe for updates or join the stakeholder community shaping Europe's digital twin ecosystem.</p>
-  <div class="cta-row">
-    <a href="https://shorturl.at/pzMGK" class="btn btn-yellow">Subscribe to Newsletter</a>
-    <a href="https://forms.gle/v17Y7df5DUwpCRZP6" class="btn btn-green">Join the Stakeholder Forum</a>
+  <!-- GET INVOLVED -->
+  <div class="sec-label" style="margin-bottom: 12px;">Get Involved</div>
+  <h2 class="gi-title">Be part of Europe's Local Digital Twin community</h2>
+  <p class="gi-sub">Subscribe for updates or join the stakeholder community shaping Europe's digital twin ecosystem.</p>
+  <div class="gi-grid">
+    <div class="gi-card gi-yellow">
+      <div class="gi-tag">Newsletter</div>
+      <h3>Stay up to date</h3>
+      <p>Get the latest news on open calls, events and results from LDT4SSC delivered straight to your inbox.</p>
+      <a href="https://shorturl.at/pzMGK" class="btn btn-yellow">Subscribe to Newsletter →</a>
+    </div>
+    <div class="gi-card gi-green">
+      <div class="gi-tag">Stakeholder Forum</div>
+      <h3>Join the conversation</h3>
+      <p>Connect with cities, researchers and innovators, share your experience and help shape the future of Local Digital Twins in Europe.</p>
+      <a href="https://forms.gle/v17Y7df5DUwpCRZP6" class="btn btn-green">Join the Stakeholder Forum →</a>
+    </div>
   </div>
 
 </div>
