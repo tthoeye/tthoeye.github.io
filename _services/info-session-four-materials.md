@@ -174,6 +174,11 @@ article > h1:first-of-type {
   background: #fff;
   border-color: var(--grey-pale);
 }
+.nw .nw-material-card.green {
+  background: var(--green-tint);
+  border-color: var(--green-pale);
+}
+.nw .nw-material-card.green:hover { box-shadow: 0 4px 16px rgba(41,163,41,0.15); }
 .nw .nw-material-card .mat-icon {
   width: 40px; height: 40px;
   border-radius: 8px;
@@ -182,12 +187,14 @@ article > h1:first-of-type {
 }
 .nw .nw-material-card.blue .mat-icon   { background: var(--blue); }
 .nw .nw-material-card.outline .mat-icon { background: var(--grey-tint); border: 1px solid var(--grey-pale); }
+.nw .nw-material-card.green .mat-icon   { background: var(--green); }
 .nw .nw-material-card .mat-label {
   font-size: 11px; font-weight: 700; letter-spacing: 0.08em;
   text-transform: uppercase; margin-bottom: 2px;
 }
 .nw .nw-material-card.blue .mat-label    { color: var(--blue); }
 .nw .nw-material-card.outline .mat-label { color: var(--grey-mid); }
+.nw .nw-material-card.green .mat-label   { color: var(--green); }
 .nw .nw-material-card .mat-title { font-size: 14px; font-weight: 700; color: var(--ink); }
 
 /* CTA banner */
@@ -266,9 +273,9 @@ article > h1:first-of-type {
         <div class="mat-title">Watch on YouTube</div>
       </div>
     </a>
-    <a href="https://ldt4ssc.eu/documents/infosession4.pdf" class="nw-material-card outline" target="_blank">
+    <a href="https://ldt4ssc.eu/documents/infosession4.pdf" class="nw-material-card green" target="_blank">
       <div class="mat-icon">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4C5562" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
       </div>
       <div>
         <div class="mat-label">Slides</div>
