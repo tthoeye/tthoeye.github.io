@@ -200,16 +200,14 @@ intro_image_hide_on_mobile: true
           <a href="https://ldt4ssc.eu/opencalls/" class="res-link">→ LDT4SSC Open Calls pages</a>
           <a href="https://ldt4ssc.eu/call-two/" class="res-link">→ Call for Pilots Manual</a>
           <a href="https://ldt4ssc.eu/call-two/" class="res-link">→ Application forms and templates per Work Strand</a>
-          <a href="https://www.b2match.com/e/local-digital-twins-smart-communities" class="res-link">→ Matchmaking Platform</a>
           <a href="https://ldt4ssc.eu/news/" class="res-link">→ News &amp; Events page</a>
         </div>
       </div>
       <div>
         <div class="sec-label" style="margin-bottom: 8px;">Get Involved</div>
         <h2 class="sec-title" style="font-size: clamp(18px, 2vw, 24px); margin-bottom: 16px;">Connect &amp; Stay Updated</h2>
-        <p style="font-size: 13.5px; color: var(--grey-mid); line-height: 1.7; margin-bottom: 20px;">Looking to connect with partners, ask a question or stay up to date with the latest news?</p>
+        <p style="font-size: 13.5px; color: var(--grey-mid); line-height: 1.7; margin-bottom: 20px;">Want to stay up to date with the latest news?</p>
         <div style="display: flex; flex-direction: column; gap: 10px;">
-          <a href="https://www.b2match.com/e/local-digital-twins-smart-communities" class="btn btn-blue" style="justify-content: center;">Find partners via Matchmaking Platform</a>
           <a href="https://shorturl.at/pzMGK" class="btn btn-outline" style="justify-content: center;">Subscribe to the newsletter</a>
         </div>
       </div>
@@ -330,7 +328,7 @@ intro_image_hide_on_mobile: true
     <summary class="faq-summary">Consortium Building</summary>
     <div class="faq-body">
       <div class="faq-q"><div class="faq-q-label">Q1</div><div class="faq-q-text">How can organisations find partners or join a consortium?</div></div>
-      <div class="faq-a"><div class="faq-a-text">The recommended way to connect with potential partners is through the LDT4SSC Matchmaking Platform, which is specifically designed to support consortium building for the Open Calls. Through the platform, organisations can:<ul><li>Create a profile describing their expertise, interests and role</li><li>Publish a project idea or consortium proposal</li><li>Search for and contact cities, SMEs, research organisations and other stakeholders</li><li>Initiate meetings and consortium discussions directly with potential partners</li></ul><br>The Matchmaking Platform is <a href="https://www.b2match.com/e/local-digital-digital-twins-smart-communities" target="_blank">available here</a>. A short tutorial on how to use the platform is also <a href="https://youtu.be/T1SeHtgg5ew?si=jdSJ6Boz8ibA9Cl5" target="_blank">available on YouTube</a>.</div></div>
+      <div class="faq-a"><div class="faq-a-text">Organisations can reach out directly to potential partners such as cities, SMEs, research organisations and other stakeholders. To stay informed about information sessions and other opportunities to connect, follow the <a href="https://ldt4ssc.eu/news/" target="_blank">News &amp; Events page</a> on the LDT4SSC website.</div></div>
       <div class="faq-sep"></div>
       <div class="faq-q"><div class="faq-q-label">Q2</div><div class="faq-q-text">Can a consortium be formed after submitting an application?</div></div>
       <div class="faq-a"><div class="faq-a-text">No. Applications must be submitted by a fully formed consortium. Consortia are expected to implement their pilots independently and cannot merge or partner with other consortia after submission.</div></div>
